@@ -6,7 +6,7 @@
 <!-- Typing SVG dinâmico -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=61DAFB&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;TypeScript+%7C+React+%7C+NestJS+%7C+Postgresql;IT%20and%20Infrastructure;Sempre+em+busca+de+melhorar!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=61DAFB&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;TypeScript+%7C+React+%7C+NestJS+%7C+Postgresql;IT%20and%20Infrastructure;Never+Satisfied+With+'It+Just+Works';Always+In+Search+Of+Incredible" alt="Typing SVG" />
   </a>
 </div>
 
