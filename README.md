@@ -1,12 +1,12 @@
 <!-- Banner de boas-vindas -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:3178C6,100:E0234E&height=200&section=header&text=Erick%20Lima&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=28&desc=Full-Stack%20Developer%20%7C%20IT%20and%20Infrastructure&descAlignY=48&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:3178C6,100:E0234E&height=200&section=header&text=Erick%20Lima&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=28&desc=Full-Stack%20Developer%20%7C%20IT%20And%20Infrastructure&descAlignY=48&descSize=18" width="100%"/>
 </div>
 
 <!-- Typing SVG dinâmico -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=61DAFB&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;IT%20and%20Infrastructure;Never+Satisfied+With+'It+Just+Works';Always+In+Search+Of+Incredible" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=61DAFB&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;IT%20And%20Infrastructure;Never+Satisfied+With+'It+Just+Works';Always+In+Search+Of+Incredible" alt="Typing SVG" />
   </a>
 </div>
 
