@@ -2,6 +2,7 @@
   <img src="./banner.svg" alt="Erick Lima, Full-Stack Developer | IT & Infrastructure" width="100%">
 
   <br>
+  <br>
 
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=22C3E6&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;IT+And+Infrastructure;Never+Satisfied+With+'It+Just+Works';Always+In+Search+Of+Incredible" alt="Typing SVG"></a>
 </div>
@@ -19,6 +20,7 @@ const currentUser: User = {
 };
 ```
 
+<br>
 <br>
 
 <div align="center">
