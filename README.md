@@ -21,6 +21,12 @@ const currentUser: User = {
 
 <br>
 
+<div align="center">
+  <p>✨ <em>“In perpetual discovery mode: turning every unknown concept<br>into a deep dive and every lesson into cleaner code.”</em> ✨</p>
+</div>
+
+<br>
+
 ## 🚀 Stack
 
 <div align="center">
@@ -34,10 +40,4 @@ const currentUser: User = {
   <img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748.svg?style=for-the-badge&logo=Prisma&logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&logo=Docker&logoColor=white">
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032.svg?style=for-the-badge&logo=git&logoColor=white">
-</div>
-
-<br>
-
-<div align="center">
-  <p>✨ <em>“In perpetual discovery mode: turning every unknown concept<br>into a deep dive and every lesson into cleaner code.”</em> ✨</p>
 </div>
