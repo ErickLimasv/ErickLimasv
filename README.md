@@ -39,5 +39,5 @@ const currentUser: User = {
 <br>
 
 <div align="center">
-  <h3>✨ <em>“In perpetual discovery mode: turning every unknown concept<br>into a deep dive and every lesson into cleaner code.”</em> ✨</h3>
+  <p>✨ <em>“In perpetual discovery mode: turning every unknown concept<br>into a deep dive and every lesson into cleaner code.”</em> ✨</p>
 </div>
